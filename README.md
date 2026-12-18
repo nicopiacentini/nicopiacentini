@@ -37,7 +37,7 @@ E-commerce platform with REST APIs, a NoSQL database and a web frontend (MERN st
 
 `Node.js` `Express` `MongoDB` `React`
 
-### Sentiment analysis on tweets · 2026 · group project
+### [Sentiment analysis on tweets](https://github.com/nicopiacentini/analisis-sentimiento-tweets) · 2026 · group project
 Sentiment classifier (positive / negative / neutral) for about 4,000 Spanish-language tweets about AI: text preprocessing with spaCy, TF-IDF, model comparison with cross-validation and Macro F1.
 
 `Python` `spaCy` `scikit-learn`
